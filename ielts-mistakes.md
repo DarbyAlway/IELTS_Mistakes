@@ -28,6 +28,10 @@ Review the table before your next session and try not to repeat an error.
 | 16 | 2026-12-14 | Task 1 body 1 (bar chart) | "for $300" / "for $1850" | Preposition | "**by** $300" (difference) / "**at** $1,850" (figure) | Use "at" for a figure, "by" for the difference between two figures. |
 | 17 | 2026-12-14 | Task 1 body 1 (bar chart) | "higher than London" | Comparison | "higher than London**'s**" | Compare spending with spending, not with a city. |
 | 18 | 2026-12-14 | Task 1 body 1 (bar chart) | "While Tokyo spending lower than $2000" | Sentence fragment – repeat of #15 (+ missing verb) | "While Tokyo **spent** slightly less, **at** $1,850..." | "spending" is a noun here – you need a verb: "spent" or "was lower". |
+| 19 | 2026-12-14 | Task 1 intro (line graph) | "the amount of visitors" | Word choice – countable noun | "the **number** of visitors" | "amount" is for uncountable things (money, time); use "number" for countable ones (visitors, cars). |
+| 20 | 2026-12-14 | Task 1 intro (line graph) | "between 2010 and 2020" | Task response – inaccurate data | "between 2010 and 2022" | Read the graph carefully – the last year is 2022 (and it contradicts your overview). |
+| 21 | 2026-12-14 | Task 1 overview (line graph) | "natural history museum" / "science museum" | Capitalisation + article (repeat of #1/#8) | "**the Natural History Museum**" / "**the Science Museum**" | Proper names of places take capitals and "the". |
+| 22 | 2026-12-14 | Task 1 overview (line graph) | "had the total number of visitors more than science museum" | Word order / structure | "had **more visitors than** the Science Museum" | Compare directly with "more X than" – drop "the total number of". |
 
 ## Error categories (for the "Error type" column)
 
@@ -51,3 +55,4 @@ Review the table before your next session and try not to repeat an error.
 - 2nd attempt (2026-12-14): the same text was resubmitted unchanged – all 9 errors repeated (#5–#13).
 - 3rd attempt (2026-12-14): 7 of 9 fixed 👍 – but repeated: passive "measure" (#5) and missing article "had lowest" (#1/#8). New: #14, #15.
 - 4th attempt (2026-12-14, body 1): fragment repeated (#15 → #18); new: preposition (#16), comparison (#17).
+- 5th attempt (2026-12-14, line graph intro+overview): article repeated before museum names (#1/#8); new: countable noun (#19), data accuracy (#20), capitalisation (#21), word order (#22).
