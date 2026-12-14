@@ -6,6 +6,83 @@ Track every error you make during practice, so you can spot patterns before exam
 When you repeat an earlier mistake, it is tagged **repeat of #N** so you can see which errors keep coming back – repeats are the most important ones to fix.
 Review the table before your next session and try not to repeat an error.
 
+## Mistake count
+
+**Total: 111 mistakes – 71 of them repeats.**
+
+### Per practice
+
+| Practice | Rows | Mistakes | Repeats |
+|----------|------|----------|---------|
+| Bar chart – intro | #1–#8 | 8 | 1 |
+| Bar chart – overview | #9–#15 | 7 | 0 |
+| Bar chart – body 1 | #16–#18 | 3 | 1 |
+| Line graph – intro | #19–#20 | 2 | 0 |
+| Line graph – overview | #21–#22 | 2 | 1 |
+| Table – intro + overview | #23–#37 | 15 | 10 |
+| Table – rewrite (intro + overview) | #38–#45 | 8 | 5 |
+| Pie charts – intro + overview | #47–#57 | 11 | 6 |
+| Pie charts – rewrite (intro + overview) | #58–#69 | 12 | 10 |
+| Line graph (water) – intro + overview | #70–#78 | 9 | 7 |
+| Line graph (water) – rewrite + body 1 | #79–#89 | 11 | 10 |
+| Bar chart (students) – full answer (~140 words) | #90–#112 | 23 | 20 |
+
+### Per grammar topic
+
+A mistake with two problems (e.g. "amount" + missing "the") is counted under both topics.
+
+| Grammar topic | Count | Rows | Rule |
+|---------------|-------|------|------|
+| **Articles** | | | |
+| Missing "the" before a singular countable noun | 4 | #27, #35, #44, #84 | the bus, the tram, the ferry |
+| Missing "the" before "number of" | 4 | #23, #34, #43, #109 | **the** number of people |
+| Missing "the" before a specific uncountable noun | 2 | #1, #8 | **the** average spending |
+| Missing "the" before a proper name / country | 3 | #21, #94, #100 | **the** Science Museum, **the** USA, **the** UK |
+| Unneeded "the" | 1 | #38 | public transport (in general) – no "the" |
+| **Nouns** | | | |
+| "amount" / "quantity" with countable nouns | 8 | #19, #23, #34, #43, #90, #96, #101, #109 | people / visitors / passengers → **number** |
+| "number" with percentages | 2 | #47, #54 | % → **the proportion / share of** |
+| "number" with uncountable nouns | 2 | #70, #76 | water, energy, money → **the amount of** |
+| Missing plural -s | 9 | #11, #54, #66, #86, #98, #104, #106, #109, #111 | two cit**ies**, the number of **students** |
+| "thousand / million" after a number takes no -s | 1 | #102 | 975 **thousand**, 3 **million** |
+| **Verbs** | | | |
+| Present tense for past data | 8 | #9, #32, #35, #40, #44, #91, #100, #110 | 2005–2025 → used, decreased, remained |
+| Wrong past form | 2 | #10, #28 | spend → **spent**, had rose → **rose** |
+| Two verbs with no link | 1 | #93 | students **studying** in... increased |
+| Subject–verb agreement | 1 | #58 | the charts **illustrate** (plural → no -s) |
+| Missing verb | 1 | #18 | Tokyo **spent** less |
+| Passive voice – no past participle | 1 | #5 | **measured** in US dollars |
+| rise vs raise | 1 | #29 | the number **rose** (no object) |
+| **Sentences** | | | |
+| Fragment starting with "While" | 3 | #15, #18, #31 | join "while" to a main clause with a comma |
+| No comma after a linking word | 5 | #13, #34, #67, #75, #103 | In addition**,** / Furthermore**,** |
+| Comma splice (two sentences joined by a comma) | 1 | #67 | ...increased**. Furthermore,** ... |
+| No space before a bracket | 2 | #26, #80 | passengers **(**in millions) |
+| No full stop at the end | 2 | #56, #112 | end every sentence with **.** |
+| Spaces around punctuation | 1 | #95 | no space before , or . – one space after |
+| **Word order and comparison** | | | |
+| Comparison structure | 4 | #12, #17, #22, #99 | of all four / London**'s** / more visitors **than** |
+| Long phrase stacked before a noun / 's | 9 | #41, #51, #54, #61, #66, #68, #73, #83, #104 | **the proportion of energy used for** X |
+| Noun + noun order | 1 | #6 | household spending |
+| Noun + noun – first noun without -s | 2 | #48, #86 | **household** energy (not households) |
+| **Prepositions** | | | |
+| Fixed phrases | 5 | #30, #42, #53, #65, #85 | **On** the other hand / almost **doubled** |
+| Missing "of" | 1 | #54 | the proportion **of** |
+| at / by with figures | 1 | #16 | **at** $1,850 / **by** $300 |
+| "used by" (not "in") | 2 | #71, #81 | water used **by** three sectors |
+| between / in vs among (with years) | 3 | #82, #92, #105 | **between** 1990 and 2020 (a period) / **in** 2015 and 2023 (two years) |
+
+### Not grammar
+
+| Topic | Count | Rows |
+|-------|-------|------|
+| Task response – inaccurate data | 7 | #20, #33, #52, #62, #74, #77, #87 |
+| Task response – missing key feature | 7 | #37, #45, #57, #69, #78, #88, #97 |
+| Task response – missing / wrong units, details | 6 | #2, #39, #49, #59, #72, #89 |
+| Wrong word / collocation / too informal | 9 | #14, #24, #36, #55, #63, #64, #68, #107, #108 |
+| Copied from the prompt | 2 | #3, #25 |
+| Spelling / capitals / "below" | 7 | #7, #50, #60, #21, #4, #79, #103 |
+
 ## Mistakes
 
 | # | Date | Task | What you wrote | Error type | Corrected version | Rule / note |
@@ -32,6 +109,96 @@ Review the table before your next session and try not to repeat an error.
 | 20 | 2026-12-14 | Task 1 intro (line graph) | "between 2010 and 2020" | Task response – inaccurate data | "between 2010 and 2022" | Read the graph carefully – the last year is 2022 (and it contradicts your overview). |
 | 21 | 2026-12-14 | Task 1 overview (line graph) | "natural history museum" / "science museum" | Capitalisation + article (repeat of #1/#8) | "**the Natural History Museum**" / "**the Science Museum**" | Proper names of places take capitals and "the". |
 | 22 | 2026-12-14 | Task 1 overview (line graph) | "had the total number of visitors more than science museum" | Word order / structure | "had **more visitors than** the Science Museum" | Compare directly with "more X than" – drop "the total number of". |
+| 23 | 2026-12-14 | Task 1 intro (table) | "illustrates amount of passengers" | Word choice + article (repeat of #19, #1) | "illustrates **the number** of passengers" | Passengers are countable → "number". And it needs "the". |
+| 24 | 2026-12-14 | Task 1 intro (table) | "four variance of public transport" | Vocabulary – wrong word | "four **types** / **kinds** / **modes** of public transport" | "variance" means a difference, not a type. |
+| 25 | 2026-12-14 | Task 1 intro (table) | "passengers (in millions) who used four ... in one city in 2005 and 2025" | Vocabulary – copied from prompt (repeat of #3) | "how many people, in millions, **travelled by** four types of public transport in a city..." | Change the words AND the structure: "the number of passengers who used" → "how many people travelled by". |
+| 26 | 2026-12-14 | Task 1 intro (table) | "passengers(in millions)" | Punctuation | "passengers **(**in millions)" | Put a space before an opening bracket. |
+| 27 | 2026-12-14 | Task 1 overview (table) | "underground train and tram" | Article (repeat of #1/#21) | "**the** underground and **the** tram" | A singular countable noun needs an article. Or use plurals: "underground trains and trams". |
+| 28 | 2026-12-14 | Task 1 overview (table) | "had rose" | Verb form (repeat of #10) | "rose" | Past simple = rose. Past perfect would be "had risen", but you don't need it here. |
+| 29 | 2026-12-14 | Task 1 overview (table) | "tram had rose the number of passengers" | Grammar – rise vs raise | "**the number of passengers** on the tram **rose**" | "rise" takes no object: the number rises. (You raise something.) |
+| 30 | 2026-12-14 | Task 1 overview (table) | "for almost twice as their old record" | Preposition / expression (repeat of #16) | "**almost doubled**" | "double" is one word for "become twice as big". "record" means the highest ever – wrong word here. |
+| 31 | 2026-12-14 | Task 1 overview (table) | "While bus's passengers slightly decrease." | Sentence fragment (repeat of #15, #18 – 3rd time) | "..., **while** the number of bus passengers fell considerably." | "While" can't start a sentence on its own: join it to the sentence before with a comma. |
+| 32 | 2026-12-14 | Task 1 overview (table) | "decrease" | Tense (repeat of #9) | "decrease**d**" / "fell" | 2005–2025 is the past → past simple. |
+| 33 | 2026-12-14 | Task 1 overview (table) | "slightly decrease" (bus 48 → 31 million) | Task response – inaccurate data (repeat of #20) | "fell **considerably**" | A drop of 17 million (over a third) is not slight. Check the size of the change before choosing an adverb. |
+| 34 | 2026-12-14 | Task 1 overview (table) | "Furthermore amount of people" | Punctuation + word choice (repeat of #13, #19) | "Furthermore**, the number** of people" | Comma after a linking word; "number" for countable people; "the" before it. |
+| 35 | 2026-12-14 | Task 1 overview (table) | "who use ferry" | Tense + article (repeat of #9, #1) | "who **used the** ferry" | Past data → past tense; singular noun → "the". |
+| 36 | 2026-12-14 | Task 1 overview (table) | "didn't change that much" | Register – too informal | "**changed little**" / "fell slightly" | Avoid contractions (didn't) and spoken phrases (that much) in academic writing. |
+| 37 | 2026-12-14 | Task 1 overview (table) | (not mentioned) | Task response – missing key feature | "The bus was the most popular in 2005, but **the underground had overtaken it** by 2025." | The overview must give the biggest change: which type was used most in each year. |
+| 38 | 2026-12-14 | Task 1 intro (table, rewrite) | "used the public transport" | Article – not needed | "used public transport" | "public transport" in general takes no "the". Use "the" only for a specific one (the bus, the tram). |
+| 39 | 2026-12-14 | Task 1 intro (table, rewrite) | "how many people used the public transport in one city" | Task response – missing details (repeat of #2) | "how many people, **in millions**, used **four types of** public transport in a city" | Always give the unit, and say what is being compared. |
+| 40 | 2026-12-14 | Task 1 overview (table, rewrite) | "the number of people that use the bus decrease" | Tense (repeat of #9, #32) | "the number of people who **used** the bus **decreased**" | Past data → past simple for every verb, including those in "who/that" clauses. |
+| 41 | 2026-12-14 | Task 1 overview (table, rewrite) | "the underground train and tram's number of people increased" | Structure – possessive | "the number of people **using the underground and the tram** increased" | Don't put a long phrase before 's. Use "the number of people using X". |
+| 42 | 2026-12-14 | Task 1 overview (table, rewrite) | "In the other hand" | Preposition | "**On** the other hand" – or better here: "**Meanwhile,**" | Fixed phrase: ON the other hand. It signals a contrast; "Meanwhile" just adds another point. |
+| 43 | 2026-12-14 | Task 1 overview (table, rewrite) | "amount of people" | Word choice + article (repeat of #19, #23, #34 – 4th time) | "**the number** of people" | People are countable → "the number of people". Never "amount". |
+| 44 | 2026-12-14 | Task 1 overview (table, rewrite) | "who use ferry stay stable" | Tense + article (repeat of #35) | "who **used the** ferry **remained** stable" | Exact same mistake as #35. Past data → past tense; singular noun → "the". |
+| 45 | 2026-12-14 | Task 1 overview (table, rewrite) | (not mentioned) | Task response – missing key feature (repeat of #37) | "...and the underground **replaced the bus as the most popular** form of transport." | The overview must say which type was used most, and how that changed. |
+| 46 | – | – | (removed – not your mistake: the chart was shown as a table) | – | – | – |
+| 47 | 2026-12-14 | Task 1 intro (pie charts) | "the number of households energy usage" | Word choice – "number" with percentages | "**the proportion of** energy used by households" | The chart is in % → "the proportion / percentage / share of". "number" is for counts. |
+| 48 | 2026-12-14 | Task 1 intro (pie charts) | "households energy usage" | Noun + noun – first noun without -s | "**household** energy use" | When a noun describes another noun, it has no -s: household energy, car sales. |
+| 49 | 2026-12-14 | Task 1 intro (pie charts) | "...energy usage in 2000 and 2020" | Task response – missing details (repeat of #2, #39) | "...used energy **in one country**, **as a percentage of the total**, in 2000 and 2020" | Say where, and the unit (%). |
+| 50 | 2026-12-14 | Task 1 overview (pie charts) | "lightning" | Spelling | "**lighting**" | lightning = flashes in a storm; lighting = lamps and lights. |
+| 51 | 2026-12-14 | Task 1 overview (pie charts) | "the water heating and lightning usage percentage" | Structure – long phrase before a noun (repeat of #41) | "**the proportion of energy used for** water heating and lighting" | Don't stack many words before a noun. Use "the proportion of X used for Y". |
+| 52 | 2026-12-14 | Task 1 overview (pie charts) | lighting "slightly decreased" (11% → 6%) | Task response – inaccurate data (repeat of #20, #33) | lighting "**almost halved**" | 11 → 6 is nearly half, not slight. Water heating (20 → 19) was the slight one. |
+| 53 | 2026-12-14 | Task 1 overview (pie charts) | "In the other hand" | Preposition – fixed phrase (repeat of #42) | "**On** the other hand" | Same as #42: ON the other hand. |
+| 54 | 2026-12-14 | Task 1 overview (pie charts) | "the number electronic device energy usage" | "number" with % + missing "of" + long phrase (repeat of #47, #41) | "**the proportion of** energy used by electronic **devices**" | % → proportion; "the proportion **of**"; devices (plural – there are many). |
+| 55 | 2026-12-14 | Task 1 overview (pie charts) | "highly increased" | Word choice – collocation | "**rose sharply**" / "**more than tripled**" | "highly" doesn't go with increase. Use sharply, considerably, dramatically. |
+| 56 | 2026-12-14 | Task 1 overview (pie charts) | "...stayed stable" (no full stop) | Punctuation | "...stayed stable**.**" | Every sentence ends with a full stop. |
+| 57 | 2026-12-14 | Task 1 overview (pie charts) | (not mentioned) | Task response – missing key feature (repeat of #37, #45 – 3rd time) | "Heating **accounted for the largest share in both years**..." | The overview must say which category was the biggest, and the biggest change. |
+| 58 | 2026-12-14 | Task 1 intro (pie charts, rewrite) | "The pie charts illustrates" | Subject–verb agreement | "The pie charts **illustrate**" | Plural subject (charts) → verb without -s. One chart illustrates; two charts illustrate. |
+| 59 | 2026-12-14 | Task 1 intro (pie charts, rewrite) | "the proportion of energy usage in one country" | Task response – missing details (repeat of #49) | "the proportion of energy **used by households** in one country" | Say WHO used the energy – households is the subject of the charts. |
+| 60 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "lightning" | Spelling (repeat of #50) | "**lighting**" | Same as #50: lightning = storm; lighting = lamps. |
+| 61 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "the percentage of water heating and lightning energy usage" | Structure – long phrase before a noun (repeat of #41, #51) | "the percentage of **energy used for** water heating and lighting" | Put the purpose after the noun: energy used for X. |
+| 62 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | lighting "slightly decreased" (11% → 6%) | Task response – inaccurate data (repeat of #52) | lighting "**almost halved**" | Same as #52: only water heating (20 → 19) fell slightly. |
+| 63 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "the ratio for heating usage" | Word choice – "ratio" | "**the proportion / share of energy used for** heating" | A ratio compares two numbers (2:1). For part of a whole (%) use proportion or share. |
+| 64 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "heavily decreased" | Word choice – collocation (repeat of #55) | "**fell considerably** / **decreased sharply**" | Same as #55: decrease/increase go with sharply, considerably, dramatically. |
+| 65 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "In the other hand" | Preposition – fixed phrase (repeat of #42, #53 – 3rd time) | "**On** the other hand" | ON the other hand. Always. |
+| 66 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "electronic device's energy usage" | Possessive + plural (repeat of #41, #54) | "the energy used by electronic **devices**" | device's = belonging to ONE device. There are many → devices. Better: avoid 's, use "used by". |
+| 67 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "sharply increased, furthermore the ratio..." | Comma splice + no comma after linking word (repeat of #13, #34) | "sharply increased**. Furthermore,** the proportion..." | "Furthermore" can't join two sentences with a comma. Start a new sentence: ". Furthermore," |
+| 68 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | "the ratio of cooking's energy usage" | Word choice + 's (repeat of #63, #41) | "the proportion of **energy used for cooking**" | Not "ratio"; and cooking doesn't own energy → no 's. |
+| 69 | 2026-12-14 | Task 1 overview (pie charts, rewrite) | (not mentioned) | Task response – missing key feature (repeat of #37, #45, #57 – 4th time) | "Overall, **heating accounted for the largest share in both years**..." | Start the overview with the biggest category. |
+| 70 | 2026-12-14 | Task 1 intro (line graph – water) | "the number of water usage" | Word choice – "number" with uncountable noun | "**the amount of water used**" | Water is uncountable → "amount". "number" is only for things you can count. |
+| 71 | 2026-12-14 | Task 1 intro (line graph – water) | "in 3 sectors" | Preposition + number style | "used **by three** sectors" | Water is used BY a sector. In formal writing, write numbers under ten as words. |
+| 72 | 2026-12-14 | Task 1 intro (line graph – water) | (no unit) | Task response – missing units (repeat of #2, #39, #49, #59 – 5th time) | "**in billions of litres**" | Copy the unit into your intro every time. |
+| 73 | 2026-12-14 | Task 1 overview (line graph – water) | "the amount of water usage in agriculture" | Structure (repeat of #61) | "the amount of water **used by** agriculture" | "amount of usage" is doubled meaning. Use "the amount of water used by X". |
+| 74 | 2026-12-14 | Task 1 overview (line graph – water) | agriculture "sharply rose" (120 → 140 → 125) | Task response – inaccurate data (repeat of #62) | agriculture "**rose slightly, then fell after 2010**" | Agriculture changed little overall. Only industry rose sharply. |
+| 75 | 2026-12-14 | Task 1 overview (line graph – water) | "Furthermore the" | No comma after linking word (repeat of #13, #34, #67) | "Furthermore**,** the" | Comma after Furthermore / In addition / However at the start of a sentence. |
+| 76 | 2026-12-14 | Task 1 overview (line graph – water) | "the number of water usage in households" | Word choice – "number" with uncountable (repeat of #70) | "**the amount of water used by** households" | Same as #70. |
+| 77 | 2026-12-14 | Task 1 overview (line graph – water) | households "stayed stable" (30 → 60) | Task response – inaccurate data (repeat of #74) | households "**doubled**" | 30 → 60 is double, not stable. Compare the first and last figure for every line. |
+| 78 | 2026-12-14 | Task 1 overview (line graph – water) | (not mentioned) | Task response – missing key feature (repeat of #37, #45, #57, #69 – 5th time) | "Overall, **agriculture used the most water throughout the period**" | Start the overview with the biggest category. |
+| 79 | 2026-12-14 | Task 1 intro (line graph – water, rewrite) | "The line graph below illustrates" | Cohesion – "below" (repeat of #4) | "The line graph illustrates" | Same as #4: there is nothing "below" in your essay. |
+| 80 | 2026-12-14 | Task 1 intro (line graph – water, rewrite) | "usage(in billions of litres)" | No space before a bracket (repeat of #26) | "water **(**in billions of litres)" | Space before an opening bracket. |
+| 81 | 2026-12-14 | Task 1 intro (line graph – water, rewrite) | "in three sectors" | Preposition – "used by" (repeat of #71) | "**used by** three sectors" | Same as #71: water is used BY a sector. |
+| 82 | 2026-12-14 | Task 1 intro (line graph – water, rewrite) | "among 1990 and 2020" | Preposition – between vs among | "**between** 1990 and 2020" | between = two points (two years); among = inside a group of three or more. |
+| 83 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | "the amount of water usage in industry" | Structure (repeat of #73) | "the amount of water **used by** industry" | Same as #73 – you used it correctly in your body paragraph! |
+| 84 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | "in industry sector" | Article – singular countable noun (repeat of #27, #44) | "by **the** industrial sector" or just "by industry" | "sector" is singular countable → needs "the". |
+| 85 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | "In the other hand" | Preposition – fixed phrase (repeat of #42, #53, #65 – 4th time) | "**On** the other hand" – or use "**Meanwhile,**" instead | If a phrase keeps going wrong, switch to one you're sure of. |
+| 86 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | "agriculture and households sector" | Noun + noun + plural + article (repeat of #48) | "**the** agricultural and **household sectors**" | Describing noun has no -s (household); two sectors → plural "sectors"; specific → "the". |
+| 87 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | households "stayed stable" (30 → 60) | Task response – inaccurate data (repeat of #77) | households "**doubled**" | Exactly the same as #77. 30 → 60 = doubled. |
+| 88 | 2026-12-14 | Task 1 overview (line graph – water, rewrite) | (not mentioned) | Task response – missing key feature (repeat of #78 – 6th time) | "Overall, **agriculture used the most water throughout the period**" | First sentence of the overview = the biggest category. |
+| 89 | 2026-12-14 | Task 1 body 1 (line graph – water) | "from 120 to 140 litres" / "125 litres" | Task response – wrong unit (repeat of #72) | "140 **billion** litres" / "125 **billion** litres" | 140 litres is one bathtub! The unit is billions of litres. |
+| 90 | 2026-12-14 | Task 1 intro (bar chart – students) | "the amount of students" | "amount" with countable noun (repeat of #19, #23, #34, #43 – 5th time) | "**the number of** students" | Students can be counted → number. |
+| 91 | 2026-12-14 | Task 1 intro (bar chart – students) | "students who study abroad" | Tense (repeat of #40) | "international students **studying** in four countries" | Past data → not present simple. "-ing" avoids the tense problem. |
+| 92 | 2026-12-14 | Task 1 intro (bar chart – students) | "among 2015 and 2023" | Preposition with years (repeat of #82) | "**in** 2015 and 2023" | Two separate years → "in 2015 and 2023". A period → "between 2015 and 2023". Never "among". |
+| 93 | 2026-12-14 | Task 1 overview (bar chart – students) | "the number of students study in" | Two verbs with no link | "the number of students **studying** in" | One subject can't have two main verbs (study... increased). Make the first one -ing. |
+| 94 | 2026-12-14 | Task 1 overview (bar chart – students) | "in USA ... and UK" | Article – country names (repeat of #21) | "in **the** USA ... and **the** UK" | Countries with States / Kingdom / Republic take "the". Canada and Australia don't. |
+| 95 | 2026-12-14 | Task 1 overview + body (bar chart – students) | "USA ,Australia" / "370 thousands ." | Spaces around punctuation | "the USA**, A**ustralia" / "370,000**.**" | No space before a comma or full stop; one space after. |
+| 96 | 2026-12-14 | Task 1 overview (bar chart – students) | "the amount of international students in Canada" | "amount" with countable noun (repeat of #90) | "**the number of** international students" | Same as #90. |
+| 97 | 2026-12-14 | Task 1 overview (bar chart – students) | (not mentioned) | Task response – missing key feature (repeat of #88 – 7th time) | "**The USA had the highest number in both years**, and Canada overtook the UK." | First sentence of the overview = the biggest category. |
+| 98 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "the highest number of student" | Missing plural -s (repeat of #11) | "the highest number of **students**" | "number of" + plural noun. |
+| 99 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "the highest ... in four countries" | Comparison structure (repeat of #12) | "the highest ... **of the four** countries" | Same as #12: superlative + "of the four...". |
+| 100 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "...is USA" | Tense + article (repeat of #9, #94) | "...**was the** USA" | Past data → was; country name → the USA. Better: "**The USA had** the highest number..." |
+| 101 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "The quantity of students who study abroad increased" | "quantity" with countable noun + unclear subject (repeat of #90) | "**The number of** international students **in the USA** increased" | quantity = amount → only for uncountable. And say which country. |
+| 102 | 2026-12-14 | Task 1 body (bar chart – students) | "975 thousands", "1,050 thousands", "430 thousands"... | "thousand" after a number has no -s | "975 **thousand**" or "**975,000**" | After a number: 975 thousand, 3 million, 2 billion – no -s. ("thousands of students" = no number.) |
+| 103 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "Further more UK's" | Spelling + no comma after linking word (repeat of #75) | "**Furthermore,** the" | One word: furthermore. Comma after it. |
+| 104 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "UK's international student increased" | 's / structure + plural (repeat of #41) | "**the number of** international **students in the UK** increased" | The NUMBER increased, not the student. Avoid 's – use "in the UK". |
+| 105 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "among 2015 and 2023" | Preposition – between vs among (repeat of #92) | "**between** 2015 and 2023" | Same as #82 and #92. |
+| 106 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "the total of international student" | Missing word + plural (repeat of #98) | "the **total number** of international **students**" | "the total number of" + plural. |
+| 107 | 2026-12-14 | Task 1 body 1 (bar chart – students) | "nearly increased" (290 → 370) | Word choice – collocation (repeat of #55, #64) | "**rose moderately**" | "nearly" means almost – it doesn't describe a rise. Use slightly / moderately / considerably. |
+| 108 | 2026-12-14 | Task 1 body 2 (bar chart – students) | "The highest changes" | Word choice – collocation + singular (repeat of #107) | "**The biggest change**" | A change is big or significant, not "high". One country → one change. |
+| 109 | 2026-12-14 | Task 1 body 2 (bar chart – students) | "in amount of foreign student" | "amount" + article + plural (repeat of #90, #98) | "in **the number of** foreign **students**" | the number of + plural. |
+| 110 | 2026-12-14 | Task 1 body 2 (bar chart – students) | "The highest changes ... is Canada" | Tense + structure (repeat of #100) | "**Canada saw the biggest change**" | Past → was/saw. And a change isn't a country – make Canada the subject. |
+| 111 | 2026-12-14 | Task 1 body 2 (bar chart – students) | "The number of foreign student" | Missing plural -s (repeat of #98) | "foreign **students**" | Same as #98. |
+| 112 | 2026-12-14 | Task 1 body 2 (bar chart – students) | "...in 2023" (no full stop) | No full stop (repeat of #56) | "...in 2023**.**" | End every sentence with a full stop. |
 
 ## Error categories (for the "Error type" column)
 
@@ -48,11 +215,21 @@ Review the table before your next session and try not to repeat an error.
 
 ## Patterns to watch
 
-- Article: 2 errors (#1, #8) – check every noun phrase for a/an/the.
+- **Top 3 to fix now (12th attempt):** missing plural -s after "number of" (9×), "amount/quantity" with countable nouns (8×), present tense for past data (8×). Still: key feature missing (7×).
+- Article: 9 errors (#1, #8, #21, #23, #27, #34, #35, #43, #44) – check every noun phrase for a/an/the. (But no "the" for "public transport" in general – #38.)
+- "While" fragment: 3 errors (#15, #18, #31) – ✅ fixed in the 7th attempt. Keep joining "while" with a comma.
+- amount → number: 4 errors (#19, #23, #34, #43) – people, passengers, visitors = "number".
 - Word order: 2 errors (#6, #12) – "household spending", not "spending household".
-- Tense: 2 errors (#9, #10) – the 2024 data is in the past: use past simple consistently.
+- Tense / verb form: 7 errors (#9, #10, #28, #32, #35, #40, #44) – past data: past simple for EVERY verb (used, decreased, remained).
 - Passive voice: 1 error (#5) – past participle after the noun: "spending, measured in dollars".
 - 2nd attempt (2026-12-14): the same text was resubmitted unchanged – all 9 errors repeated (#5–#13).
 - 3rd attempt (2026-12-14): 7 of 9 fixed 👍 – but repeated: passive "measure" (#5) and missing article "had lowest" (#1/#8). New: #14, #15.
 - 4th attempt (2026-12-14, body 1): fragment repeated (#15 → #18); new: preposition (#16), comparison (#17).
 - 5th attempt (2026-12-14, line graph intro+overview): article repeated before museum names (#1/#8); new: countable noun (#19), data accuracy (#20), capitalisation (#21), word order (#22).
+- 6th attempt (2026-12-14, table intro+overview): good – no "below", units included, no numbers in the overview. Repeated: article, amount/number, fragment, tense, comma, copying the prompt. New: wrong word "variance" (#24), rise vs raise (#29), informal register (#36), missing key feature (#37).
+- 7th attempt (2026-12-14, table rewrite): better – "while" fragment fixed ✅, intro structure paraphrased ✅, "the number of" used twice ✅, "the bus" ✅. Still repeated: "amount of people" (4th time), present tense for past data, "who use ferry" (same as #35), units missing, key feature missing. New: unneeded "the" (#38), possessive (#41), "In the other hand" (#42).
+- 8th attempt (2026-12-14, pie charts intro+overview): every verb in past tense ✅ (first time!), both "while" clauses joined correctly ✅, no "amount" ✅. Repeated: "In the other hand" (#42 → #53), key feature missing (3rd time), units missing, stacked nouns, inaccurate "slightly". New: "number" with % (#47), "households energy" (#48), lightning/lighting (#50), "highly increased" (#55).
+- 9th attempt (2026-12-14, pie charts rewrite): "proportion/percentage" instead of "number" ✅, "the" before proportion/percentage ✅, "while" joined ✅, self-corrected "stay" → "stayed" ✅. Repeated (10): lightning, stacked nouns, "slightly" for lighting, "In the other hand" (3rd), collocation, key feature (4th), missing households. New: "illustrates" with plural subject (#58), "ratio" (#63), comma splice with "furthermore" (#67).
+- 10th attempt (2026-12-14, line graph – water): "The line graph illustrates" ✅ (verb agreement), "Furthermore" starts a new sentence ✅ (no comma splice), past tense ✅, "Overall," ✅. Repeated (7): wrong data twice, key feature (5th), units (5th), comma after Furthermore, stacked "water usage". New: "number" with uncountable water (#70), "in 3 sectors" (#71).
+- 11th attempt (2026-12-14, water rewrite + body 1): body paragraph is good – "the amount of water used by agriculture" ✅, "from 120 to 140" ✅, "between 1990 and 2010" ✅, past tense ✅. But the intro/overview rewrite repeated last time's mistakes (households "stable" again, key feature missing again) – the fixes from the feedback weren't applied. Only ~75 words – needs 150+. New: "among" for two years (#82).
+- 12th attempt (2026-12-14, bar chart – students, first full answer ~140 words): all 4 parts written ✅, every figure correct ✅ (no data mistakes!), "(in thousands)" in intro ✅, no "below" ✅, "from X to Y" ✅, "while" joined ✅, no "On the other hand" ✅. 23 mistakes in ~140 words (≈16 per 100 words – down from ≈25 in the first table attempt). Repeated most: student → students, amount → number, "among". New: two verbs (#93), punctuation spacing (#95), "975 thousands" (#102).
