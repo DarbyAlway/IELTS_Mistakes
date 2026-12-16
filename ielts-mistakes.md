@@ -8,7 +8,7 @@ Review the table before your next session and try not to repeat an error.
 
 ## Mistake count
 
-**Total: 122 mistakes – 79 of them repeats.**
+**Total: 140 mistakes – 92 of them repeats.**
 
 ### Per practice
 
@@ -27,6 +27,9 @@ Review the table before your next session and try not to repeat an error.
 | Line graph (water) – rewrite + body 1 | #79–#89 | 11 | 10 |
 | Bar chart (students) – full answer (~140 words) | #90–#112 | 23 | 20 |
 | Drill – correct 10 sentences (7 of 15 fixed) | #113–#123 | 11 | 8 |
+| Side chat – museum line graph (2 versions, ~5.0–5.5 → ~5.5) + Gundam bar chart | #124–#141 | 18 | 13 |
+
+*From #124, rows from the side chat group one kind of mistake per row (e.g. #124 happened 9 times in one answer).*
 
 ### Per grammar topic
 
@@ -38,26 +41,28 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 | Missing "the" before a singular countable noun | 5 | #27, #35, #44, #84, #114 | the bus, the tram, the ferry |
 | Missing "the" before "number of" | 4 | #23, #34, #43, #109 | **the** number of people |
 | Missing "the" before a specific uncountable noun | 2 | #1, #8 | **the** average spending |
-| Missing "the" before a proper name / country | 3 | #21, #94, #100 | **the** Science Museum, **the** USA, **the** UK |
+| Missing "the" before a proper name / country | 4 | #21, #94, #100, #126 | **the** Science Museum, **the** USA, **the** UK |
+| Missing "the" before a superlative / known group | 1 | #127 | **the** highest, among **the** three museums |
 | Unneeded "the" | 1 | #38 | public transport (in general) – no "the" |
 | **Nouns** | | | |
-| "amount" / "quantity" with countable nouns | 8 | #19, #23, #34, #43, #90, #96, #101, #109 | people / visitors / passengers → **number** |
+| "amount" / "quantity" with countable nouns | 9 | #19, #23, #34, #43, #90, #96, #101, #109, #125 | people / visitors / passengers → **number** |
 | "number" with percentages | 2 | #47, #54 | % → **the proportion / share of** |
 | "number" with uncountable nouns | 2 | #70, #76 | water, energy, money → **the amount of** |
 | Missing plural -s | 13 | #11, #54, #66, #86, #98, #104, #106, #109, #111, #113, #115, #119, #123 | two cit**ies**, the number of **students**, 48 million **people** |
-| "thousand / million" after a number takes no -s | 2 | #102, #117 | 975 **thousand**, 3 **million** |
+| "thousand / million" after a number takes no -s | 3 | #102, #117, #124 (9×) | 975 **thousand**, 3 **million** |
 | **Verbs** | | | |
-| Present tense for past data | 9 | #9, #32, #35, #40, #44, #91, #100, #110, #121 | 2005–2025 → used, decreased, remained |
-| Wrong past form | 2 | #10, #28 | spend → **spent**, had rose → **rose** |
-| Two verbs with no link | 1 | #93 | students **studying** in... increased |
-| Subject–verb agreement | 1 | #58 | the charts **illustrate** (plural → no -s) |
+| Present tense for past data | 10 | #9, #32, #35, #40, #44, #91, #100, #110, #121, #130 | 2005–2025 → used, decreased, remained |
+| Wrong verb form | 3 | #10, #28, #129 | spend → **spent**, had rose → **rose**, got increased → **increased** |
+| Adjective instead of adverb | 1 | #131 | rose **continuously** |
+| Two verbs with no link | 2 | #93, #138 | students **studying** in... increased |
+| Subject–verb agreement | 2 | #58, #137 | the charts **illustrate** (plural → no -s) |
 | Missing verb | 1 | #18 | Tokyo **spent** less |
 | Passive voice – no past participle | 1 | #5 |
 | Passive with a verb that takes no object | 1 | #118 | the share **tripled** (not "was tripled") | **measured** in US dollars |
 | rise vs raise | 1 | #29 | the number **rose** (no object) |
 | **Sentences** | | | |
-| Fragment starting with "While" | 4 | #15, #18, #31, #122 | join "while" to a main clause with a comma |
-| No comma after a linking word | 5 | #13, #34, #67, #75, #103 | In addition**,** / Furthermore**,** |
+| Fragment (While / Although / Whereas / Which / But) | 5 | #15, #18, #31, #122, #132 | join "while" to a main clause with a comma |
+| No comma after a linking word | 6 | #13, #34, #67, #75, #103, #128 | In addition**,** / Furthermore**,** |
 | Comma splice (two sentences joined by a comma) | 1 | #67 | ...increased**. Furthermore,** ... |
 | No space before a bracket | 2 | #26, #80 | passengers **(**in millions) |
 | No full stop at the end | 2 | #56, #112 | end every sentence with **.** |
@@ -66,6 +71,7 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 | Comparison structure | 4 | #12, #17, #22, #99 | of all four / London**'s** / more visitors **than** |
 | Long phrase stacked before a noun / 's | 10 | #41, #51, #54, #61, #66, #68, #73, #83, #104, #119 | **the proportion of energy used for** X |
 | Noun + noun order | 1 | #6 | household spending |
+| Repeated meaning ("visitors visited") | 1 | #133 | the number of **visitors to** X |
 | Noun + noun – first noun without -s | 2 | #48, #86 | **household** energy (not households) |
 | **Prepositions** | | | |
 | Fixed phrases | 5 | #30, #42, #53, #65, #85 | **On** the other hand / almost **doubled** |
@@ -73,18 +79,18 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 | at / by with figures | 1 | #16 | **at** $1,850 / **by** $300 |
 | "used by" (not "in") | 2 | #71, #81 | water used **by** three sectors |
 | used by (who) vs used for (purpose) | 1 | #116 | used **by** households / used **for** heating |
-| between / in vs among (with years) | 4 | #82, #92, #105, #120 | **between** 1990 and 2020 (a period) / **in** 2015 and 2023 (two years) |
+| between / in vs among (with years) | 5 | #82, #92, #105, #120, #134 | **between** 1990 and 2020 (a period) / **in** 2015 and 2023 (two years) |
 
 ### Not grammar
 
 | Topic | Count | Rows |
 |-------|-------|------|
-| Task response – inaccurate data | 7 | #20, #33, #52, #62, #74, #77, #87 |
-| Task response – missing key feature | 7 | #37, #45, #57, #69, #78, #88, #97 |
+| Task response – inaccurate data | 8 | #20, #33, #52, #62, #74, #77, #87, #136 |
+| Task response – missing key feature | 8 | #37, #45, #57, #69, #78, #88, #97, #135 |
 | Task response – missing / wrong units, details | 6 | #2, #39, #49, #59, #72, #89 |
-| Wrong word / collocation / too informal | 10 | #14, #24, #36, #55, #63, #64, #68, #107, #108, #121 |
+| Wrong word / collocation / too informal | 12 | #14, #24, #36, #55, #63, #64, #68, #107, #108, #121, #140, #141 |
 | Copied from the prompt | 2 | #3, #25 |
-| Spelling / capitals / "below" | 7 | #7, #50, #60, #21, #4, #79, #103 |
+| Spelling / typos / capitals / "below" | 8 | #7, #50, #60, #21, #4, #79, #103, #139 |
 
 ## Mistakes
 
@@ -213,6 +219,24 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 | 121 | 2026-12-14 | Drill (correct the sentence) | "The highest change is in Canada" | Collocation + tense (repeat of #108, #110) | "**The biggest change was** in Canada" | A change is big, not high. Past data → was. |
 | 122 | 2026-12-14 | Drill (correct the sentence) | "While the number of car fell slightly." – not spotted | Sentence fragment (repeat of #15, #18, #31 – 4th time) | "**The number of cars fell slightly.**" or "..., while the number of cars fell slightly." | A sentence can't start with "While" and stop – it needs a main clause. |
 | 123 | 2026-12-14 | Drill (correct the sentence) | "the number of car" (changed from "cars") | Missing plural -s (repeat of #113) | "the number of **cars**" | "cars" was already correct – don't remove the -s. |
+| 124 | 2026-12-14–16 | Side chat – Gundam bar chart | "2.5 millions kits", "2.4 millions person" (9× in one answer) | "million" after a number (repeat of #102, #117) | "2.5 **million** kits" | After a number: million / thousand, no -s. |
+| 125 | 2026-12-14–16 | Side chat – museum line graph | "quantity / figure of visitors" | "quantity" with countable noun (repeat of #101) | "**the number of** visitors" | Visitors can be counted → the number of. |
+| 126 | 2026-12-14–16 | Side chat – museum + Gundam | "Science Museum", "USA" | Missing "the" – names / countries (repeat of #21, #94) | "**the** Science Museum", "**the** USA" | Museum names and the USA / the UK take "the". China and Japan don't. |
+| 127 | 2026-12-14–16 | Side chat – museum line graph | "highest / lowest", "among three museums" | Missing "the" – superlative / known group | "**the** highest", "among **the** three museums" | Superlatives always take "the". "the three museums" = the ones on the graph. |
+| 128 | 2026-12-14–16 | Side chat – museum + Gundam | "However in 2015", "Furthermore in 2020", "After 2005" | No comma after a linking phrase (repeat of #103) | "However**,** in 2015" / "After 2005**,**" | Comma after a linking word or an opening time phrase. |
+| 129 | 2026-12-14–16 | Side chat – museum + Gundam | "had rose", "drop down", "keep dropping", "keep steady raised", "got increased" | Wrong verb form (repeat of #28) | "rose", "fell", "kept falling", "remained steady", "increased" | Use one simple past verb: rose / fell / remained / increased. |
+| 130 | 2026-12-14–16 | Side chat – museum + Gundam | "stay", "decrease", "sharply increase" | Present tense for past data (repeat of #121) | "stayed", "decreased", "increased sharply" | Past data → past simple. |
+| 131 | 2026-12-14–16 | Side chat – museum line graph | "continuous rose" | Adjective instead of adverb | "rose **continuously**" | A verb is described by an adverb (-ly): rose steadily / continuously. |
+| 132 | 2026-12-14–16 | Side chat – museum + Gundam | "Although the number...", "Whereas, the...", "Which is the lowest...", "But the figure..." | Sentence fragment (repeat of #122) | Join to a main clause: "..., although the number..." | Although / Whereas / Which / While can't stand alone as a sentence. Don't start with "But". |
+| 133 | 2026-12-14–16 | Side chat – museum line graph | "visitors visited (in) X" | Structure – repetition | "the number of **visitors to** X" | visitors already means people who visit → "visitors to the museum". |
+| 134 | 2026-12-14–16 | Side chat – museum + Gundam | "between 2000 to 2020", "among 2000 and 2020" | Preposition with years (repeat of #120) | "**between** 2000 **and** 2020" or "**from** 2000 **to** 2020" | between + and; from + to. Never mix them, never "among". |
+| 135 | 2026-12-14–16 | Side chat – museum + Gundam | crossover not mentioned (all three answers) | Task response – missing key feature (repeat of #97) | "the Science Museum **overtook** the History Museum in 2010" | When two lines cross, that's a key feature for the overview. |
+| 136 | 2026-12-14–16 | Side chat – museum + Gundam | "rose continuously" (there was a dip); "doubled" (2.5 → 11) | Task response – inaccurate data (repeat of #87) | "rose overall, despite a dip"; "**more than quadrupled**" | Check every line point by point; 2.5 → 11 is over 4×. |
+| 137 | 2026-12-14–16 | Side chat – museum line graph | "The graph illustrate" | Subject–verb agreement (repeat of #58) | "The graph **illustrates**" | One graph → illustrates. |
+| 138 | 2026-12-14–16 | Side chat – Gundam bar chart | "the number of kits were sold" | Two verbs with no link (repeat of #93) | "the number of kits **sold**" | Drop "were" – "sold" describes the kits. |
+| 139 | 2026-12-14–16 | Side chat – museum + Gundam | "form" (from), "the the", "to11" | Typos | "from", "the", "to 11" | Read your answer once more before you submit. |
+| 140 | 2026-12-14–16 | Side chat – museum line graph | "got the lowest", "got lower" | Word choice – "get" (repeat of #14) | "**had** the lowest", "**fell**" | "get" is informal – use had / was / fell. |
+| 141 | 2026-12-14–16 | Side chat – museum line graph | "both sectors" (museums); "According to the number of..." | Word choice | "both **museums**"; "**Looking at** the number of..." | Use the word from the chart. "According to" = what a source says. |
 
 ## Error categories (for the "Error type" column)
 
@@ -229,7 +253,7 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 
 ## Patterns to watch
 
-- **Top 3 to fix now (after drill 1):** missing plural -s (13×), long phrase stacked before a noun (10×), present tense for past data (9×). Still: key feature missing (7×), "While" fragment (4×).
+- **Top 3 to fix now (after side chat, 2026-12-16):** missing plural -s (13×), present tense for past data (10×), long phrase stacked before a noun (10×). Still: key feature missing (8× – look for lines that cross!), "million/thousand" + -s (9× in one answer).
 - Article: 9 errors (#1, #8, #21, #23, #27, #34, #35, #43, #44) – check every noun phrase for a/an/the. (But no "the" for "public transport" in general – #38.)
 - "While" fragment: 3 errors (#15, #18, #31) – ✅ fixed in the 7th attempt. Keep joining "while" with a comma.
 - amount → number: 4 errors (#19, #23, #34, #43) – people, passengers, visitors = "number".
@@ -248,3 +272,4 @@ A mistake with two problems (e.g. "amount" + missing "the") is counted under bot
 - 11th attempt (2026-12-14, water rewrite + body 1): body paragraph is good – "the amount of water used by agriculture" ✅, "from 120 to 140" ✅, "between 1990 and 2010" ✅, past tense ✅. But the intro/overview rewrite repeated last time's mistakes (households "stable" again, key feature missing again) – the fixes from the feedback weren't applied. Only ~75 words – needs 150+. New: "among" for two years (#82).
 - 12th attempt (2026-12-14, bar chart – students, first full answer ~140 words): all 4 parts written ✅, every figure correct ✅ (no data mistakes!), "(in thousands)" in intro ✅, no "below" ✅, "from X to Y" ✅, "while" joined ✅, no "On the other hand" ✅. 23 mistakes in ~140 words (≈16 per 100 words – down from ≈25 in the first table attempt). Repeated most: student → students, amount → number, "among". New: two verbs (#93), punctuation spacing (#95), "975 thousands" (#102).
 - Drill 1 (2026-12-14, correct 10 sentences): 7 of 15 planted mistakes fixed. Fixed well: amount → number ✅, "On the other hand" ✅, "the number of" ✅, "the USA" ✅, rose ✅, "Furthermore," ✅. Missed: plural -s (visitor), "the bus", "thousands", "among", "While" fragment. Made correct words wrong: cars → car, households → household, "for heating" → "by heating". New: "48 million person" (#115), by vs for (#116), "was tripled" (#118).
+- Side chat (2026-12-14 to 16): museum line graph ×2 (rough estimate v1 ~5.0–5.5, v2 ~5.5) and Gundam bar chart (not scored). Improved ✅: "On the other hand", "over the 20-year period", "between 2005 and 2025", "this figure" / "the figure for"; word-choice exercise 5/6, "attendance at" 2/2. Taught: between/among/from...to, number/amount/quantity/proportion/figure, alternatives to "the number of", "the" with countries. Not done yet: transport % table (Car/Bus/Train/Bicycle, 1990/2005/2020).
